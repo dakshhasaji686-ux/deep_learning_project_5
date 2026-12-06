@@ -3,6 +3,9 @@
 
 A Deep Learning project to classify IMDB movie reviews as Positive or Negative.
 
+# project explanation
+https://drive.google.com/file/d/1VpUoKWrSPTLc-B1KH6z9tWm9nP9JfaER/view?usp=sharing
+
 ### Dataset
 - IMDB 50K Movie Reviews
 - 25,000 Positive reviews
